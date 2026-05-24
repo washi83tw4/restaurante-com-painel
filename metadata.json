@@ -1,0 +1,6 @@
+{
+  "name": "Restaurante da Fátima",
+  "description": "Um site de restaurante acolhedor, moderno e responsivo com cardápio interativo, história, horários e localização.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
